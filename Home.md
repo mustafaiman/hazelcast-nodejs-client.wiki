@@ -1,6 +1,6 @@
 This wiki provides **platform specific** documentation for Hazelcast Node.js Client.
 Hazelcast native clients try to provide a uniform interface in all programming languages
-that are natively supported by Hazelcast. For 
+that are natively supported by Hazelcast.
 
 This wiki intends to document Node.js/Javascript specific features that are not in line
 with other Hazelcast Native Client languages.
